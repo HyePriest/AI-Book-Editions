@@ -4,7 +4,7 @@
 
 | 书名 | 作者 | 原版文件 | 中文精排本 |
 | --- | --- | --- | --- |
-| 科学哲学：牛津通识读本（第 2 版） | Samir Okasha | [英文 EPUB](<原版/Philosophy of Science - A Very Short Introduction (2nd ed.) - Samir Okasha.epub>) | [PDF](PDF版本/科学哲学：牛津通识读本（第2版·中文精排本）.pdf) |
-| 化学：牛津通识读本 | Peter Atkins | [英文 EPUB](<原版/Chemistry - A Very Short Introduction - Peter Atkins.epub>) | [PDF](PDF版本/化学：牛津通识读本（中文精排本）.pdf) |
-| 西方哲学史（上下卷） | 伯特兰·罗素 | [中文 EPUB](原版/西方哲学史（上下卷）.epub) | [PDF](PDF版本/西方哲学史（上下卷）.pdf) |
-| 哲学简史 | 伯特兰·罗素 | [中文 MOBI](原版/哲学简史（罗素）.mobi) | [PDF](PDF版本/哲学简史（罗素）.pdf) |
+| 科学哲学：牛津通识读本（第 2 版） | Samir Okasha | [英文 EPUB](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/Philosophy-of-Science-2e.en.epub) | [PDF](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/Philosophy-of-Science-2e.zh-CN.pdf) |
+| 化学：牛津通识读本 | Peter Atkins | [英文 EPUB](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/Chemistry.en.epub) | [PDF](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/Chemistry.zh-CN.pdf) |
+| 西方哲学史（上下卷） | 伯特兰·罗素 | [中文 EPUB](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/A-History-of-Western-Philosophy.zh-CN.epub) | [PDF](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/A-History-of-Western-Philosophy.zh-CN.pdf) |
+| 哲学简史 | 伯特兰·罗素 | [中文 MOBI](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/Russell-Philosophy.zh-CN.mobi) | [PDF](https://github.com/HyePriest/AI-Book-Editions/releases/download/books-v1/Russell-Philosophy.zh-CN.pdf) |
